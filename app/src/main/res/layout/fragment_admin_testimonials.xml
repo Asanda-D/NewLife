@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AdminTestimonialsFragment">
+
+    <!-- RecyclerView to show testimonials -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerAdminTestimonials"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:clipToPadding="false"
+        android:scrollbars="vertical" />
+
+    <!-- Floating Action Button to add a new testimonial -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddTestimonial"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="Add Testimonial"
+        android:src="@drawable/ic_add_button"
+        android:tint="@android:color/white"
+        app:backgroundTint="@color/light_blue"
+        android:layout_gravity="bottom|end"
+        app:layout_anchor="@id/recyclerAdminTestimonials"
+        android:layout_margin="20dp" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

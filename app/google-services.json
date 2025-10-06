@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "124003187497",
+    "project_id": "splashscreenapp-39d9b",
+    "storage_bucket": "splashscreenapp-39d9b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:124003187497:android:8952f1422273a41e321538",
+        "android_client_info": {
+          "package_name": "com.example.splashscreen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHJSu2pn6WUbC243-vpB8NEnEJM86Ztu8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
